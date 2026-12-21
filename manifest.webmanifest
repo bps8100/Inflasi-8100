@@ -1,0 +1,17 @@
+{
+  "name": "Dashboard Inflasi Provinsi Maluku",
+  "short_name": "Inflasi Maluku",
+  "description": "Dashboard Inflasi Provinsi Maluku (2022=100) - Tim Statistik Harga BPS Provinsi Maluku",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#b85432",
+  "theme_color": "#b85432",
+  "lang": "id",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
